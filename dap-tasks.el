@@ -28,6 +28,7 @@
 (require 'json)
 
 (declare-function dap-variables-find-vscode-config "dap-variables" (f root))
+(declare-function dap-variables-expand-in-launch-configuration "dap-mode" (conf))
 (defun dap-tasks-find-tasks-json ()
   "Return the path to current project's launch.json file.
 Yields nil if it cannot be found or there is no project."
